@@ -5,6 +5,8 @@ This plugin is Bedrock OP Command Rerote System.
 CRS
 
 wow cool!!
+
+How to use
 ---------------------------------------------------
 need Geyser
 /reroute create [NAME]             : Create Reroute
