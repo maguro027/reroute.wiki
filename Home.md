@@ -9,11 +9,11 @@ wow cool!!
 How to use
 ---------------------------------------------------
 need Geyser
-/reroute create [NAME]             : Create Reroute
-/reroute addcommand [NAME]         : Addcommand 
-                                     %P% ID              return .maguro027
-                                     %N% . Remove ID     return  maguro027
-                                     say %P% to %N%
-                                     .maguro027 to maguro027
-/reroute run [NAME]                : Command run to Console
+/reroute create [NAME]       : Create Reroute
+/reroute addcommand [NAME]   : Addcommand 
+                               %P% ID              return .maguro027
+                               %N% . Remove ID     return  maguro027
+                               say %P% to %N%
+                               .maguro027 to maguro027
+/reroute run [NAME]          : Command run to Console
 
